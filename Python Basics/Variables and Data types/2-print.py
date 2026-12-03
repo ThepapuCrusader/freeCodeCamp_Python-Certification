@@ -6,4 +6,4 @@ print('Hello World!') # 'Hello World' es el argumento que le pasamos a la funcio
 
 print('ABCSD', 'HUHDSA', 'Heil Preußen')
 #.............
-prin(12313213)
+print(12)
