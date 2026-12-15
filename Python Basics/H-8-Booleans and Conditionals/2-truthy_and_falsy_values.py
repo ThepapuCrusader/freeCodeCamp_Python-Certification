@@ -49,6 +49,6 @@ print(not True) # False
 is_admin = False
 
 if not is_admin: # Esta liniea evalua si 'is_admin' no es True
-    print("No eres administrador)
+    print("No eres administrador")
 else:
     print('Bienvenido nuevamente') 
