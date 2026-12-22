@@ -9,7 +9,7 @@ def number_pattern(n):
             pattern += str(number) + ' '
         else:
             continue
-    return pattern
+    return pattern.strip()
 
 print(number_pattern(8))
 print(number_pattern(12))
