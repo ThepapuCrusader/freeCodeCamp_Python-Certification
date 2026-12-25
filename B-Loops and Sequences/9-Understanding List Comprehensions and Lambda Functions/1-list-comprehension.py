@@ -15,7 +15,12 @@ print(even_numbers) # [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30
 # segundo ejemplo
 numbers = [1, 2, 3, 4, 5]
 result = [(num, 'Even') if num % 2 == 0 else (num, 'Odd') for num in numbers] # si el numero resulta divisible entre 2 se añadira ese numero dentro de una tupla junto a la palabra 'Even' de otra forma se lo hara con la palabra 'Odd'
+# num = 7
+# label = 'Even' if num % 2 == 0 else 'Odd'
 print(result)
+
+# listas internas, al trabajr con listas declare que era mas eficiente crear listas internas multiples haciendolo manualmente, sin embargo se peude mejorar la eficacia de eso al usar list-comprehesion
+listas_repetidas = [[] for i in range(3)]
 
 # filter() es usado para seleccionar dterminados iterables que cumplen con una condicion en especifico
 words = ['tree', 'sky', 'mountain', 'river', 'cloud', 'sun']
