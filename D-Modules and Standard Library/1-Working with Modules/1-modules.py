@@ -25,9 +25,3 @@
 from math import * # podemos invocar todas las funciones de math pero sin usar este uktimo como prefijo
 
 sqrt(409)
-
-# if __name__ = '__main__' , '__name__' es una variable de python, si un archivo de python es ejecutado directamente el valor de esta variabvle pasa a ser "__main__"
-# pero si ese archivo es importado como un modulo a otro archivo el valor de '__name__' pasa a ser el nombre del archivo actual
-
-if __name__ == "__name__": # seran muy frecuentes los encuentros con esta linea, cuyo bloque bloque de codigo solo se ejecutara si el modulo es el programa principal
-    pass 
